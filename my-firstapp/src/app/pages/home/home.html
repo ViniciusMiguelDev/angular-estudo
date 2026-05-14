@@ -1,0 +1,25 @@
+<button routerLink="/list">Lista</button>
+<button routerLink="/prop">Property</button>
+<h1 class="principal">{{ city() }}, {{ 1 + 1 }}</h1>
+
+<br />
+
+<input type="text" [(ngModel)]="nome" />
+<h1 style="color: green;">Username: {{ nome() }}</h1>
+
+<h1 class="principal2">Username: {{ username }}</h1>
+<button (click)="userUpper()">TO UPPERCASE</button>
+<button (click)="userLower()">to lowercase</button>
+
+<div class="numbers">
+  <p>Count: {{ value() }}</p>
+  <div class="buttons">
+    <button (click)="increment()">+1</button>
+    <button (click)="decrement()">-1</button>
+  </div>
+  @if (isPar()) {
+    <p>Result: Par</p>
+  } @else {
+    <p>Result: Impar</p>
+  }
+</div>

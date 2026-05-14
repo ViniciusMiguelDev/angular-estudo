@@ -1,0 +1,10 @@
+<button routerLink="/">Voltar</button>
+
+<h1>Lista:</h1>
+
+<ol>
+  @for (u of users(); track u) {
+    <li>Id: {{u.id}} - Nome: {{u.nome}}</li>
+  }
+</ol>
+

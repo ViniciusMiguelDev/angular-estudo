@@ -1,0 +1,16 @@
+.numbers {
+  display: flex;
+  width: 200px;
+  margin-top: 30px;
+  border: 10px solid var(--principal);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.buttons {
+  display: flex;
+  padding: 5px;
+  gap: 5px;
+  border: 5px dotted var(--principal-2);
+}

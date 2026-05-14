@@ -1,0 +1,21 @@
+<h1>Aprendendo property binding</h1>
+<h2>{{titulo()}}</h2>
+<button routerLink="/">voltar</button>
+
+<h3>1- Imagem com prop bind</h3>
+<img [src]="imagemUrl()" width="200">
+<button (click)="trocarImagem()">Trocar</button>
+
+<h3>2- Botao desabilitado</h3>
+<button [disabled]="botaoDesabilitado()">BOTAUM</button>
+<button (click)="alternarBotao()">trocar</button>
+
+<h3>3- Placeholder dinamico</h3>
+<input type="text" [placeholder]="placeHolderTexto()">
+<button (click)="mudarPlaceholder()">trocar</button>
+
+<h3>4- Barra progress</h3>
+<progress [value]="progresso()" [max]="100"></progress>
+<p>Progresso: {{progresso()}}%</p>
+<button (click)="aumentar()">Aumentar</button>
+<button (click)="diminuir()">Diminuir</button>
